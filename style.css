@@ -68,7 +68,7 @@ a:hover,
 
 /* ==== Navigation Bar ==== */
 nav {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.4);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
   position: sticky;
@@ -99,8 +99,10 @@ nav li {
 }
 
 /* ==== Hero Section ==== */
-.hero {
-  background: linear-gradient(135deg, hsl(var(--primary-h), var(--primary-s), 70%), hsl(var(--accent-h), var(--accent-s), 70%));
+  background: linear-gradient(135deg, hsl(var(--primary-h), var(--primary-s), 70%), hsl(var(--accent-h), var(--accent-s), 70%);
+  background-image: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1800&q=80');
+  background-size: cover;
+  background-position: center;
   color: #fff;
   text-align: center;
   padding: 6rem 1rem;
@@ -153,11 +155,12 @@ section h2 {
   gap: 1.5rem;
 }
 .project-card {
-  background: var(--bg-color);
-  border: 1px solid rgba(0,0,0,0.08);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
   border-radius: var(--border-radius);
   overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   transition: var(--transition);
   display: flex;
   flex-direction: column;
@@ -200,10 +203,12 @@ section h2 {
   gap: 2rem;
 }
 .blog-card {
-  background: var(--bg-color);
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
   border-radius: var(--border-radius);
   overflow: hidden;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.07);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   transition: var(--transition);
   display: flex;
   flex-direction: column;
@@ -240,14 +245,13 @@ section h2 {
 }
 
 /* ==== Footer ==== */
-footer {
-  background: var(--bg-color);
+  background: rgba(255, 255, 255, 0.15);
+  border-top: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
   color: var(--text-color);
   padding: 2rem 0;
-  border-top: 1px solid rgba(0,0,0,0.1);
   text-align: center;
   font-size: 0.9rem;
-}
 footer .social {
   margin-top: 0.5rem;
   display: flex;
